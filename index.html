@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صدقة جارية - أذكار يومية</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+
+h1 {
+  color: #ffd700;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+button {
+  background: #ffd700;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #ffcc00;
+}
+
+.counter {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #00ffcc;
+}
+</style>
+</head>
+
+<body>
+
+<h1>صدقة جارية عن روح والدي<br>بابكر حسن بركات 🤍</h1>
+
+<div class="card">
+<h2>أذكار الصباح</h2>
+<p>اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت وإليك النشور.</p>
+<p>أصبحنا على فطرة الإسلام وعلى كلمة الإخلاص...</p>
+</div>
+
+<div class="card">
+<h2>أذكار المساء</h2>
+<p>اللهم بك أمسينا وبك أصبحنا وبك نحيا وبك نموت وإليك المصير.</p>
+<p>أمسينا على فطرة الإسلام وعلى كلمة الإخلاص...</p>
+</div>
+
+<div class="card">
+<h2>تسبيح 33 مرة</h2>
+<p>سبحان الله</p>
+
+<button onclick="tasbeeh()">اضغط للتسبيح</button>
+<div class="counter" id="count">العدد: 0 / 33</div>
+<div class="counter" id="done"></div>
+</div>
+
+<div class="card">
+<h2>دعاء للوالدين</h2>
+<p>رب اغفر لي ولوالدي وارحمهما كما ربياني صغيرا.</p>
+</div>
+
+<script>
+let counter = 0;
+
+function tasbeeh() {
+  if(counter < 33){
+    counter++;
+    document.getElementById("count").innerHTML = "العدد: " + counter + " / 33";
+  }
+  if(counter == 33){
+    document.getElementById("done").innerHTML = "✔ تم 33 مرة، تقبل الله 🤍";
+  }
+}
+</script>
+
+</body>
+</html>
